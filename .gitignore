@@ -1,0 +1,48 @@
+
+# Переменные окружения
+.env
+.env.*
+!.env.example
+
+# Секреты
+secrets/
+**/secrets/
+*.secret
+*.key
+*.pem
+*.p12
+*.pfx
+*.mobileconfig
+*.ovpn
+*.client.conf
+
+# Приватные SSH-ключи
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+
+# Пароли Ansible Vault
+vault-password*
+*.retry
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Временные файлы
+*.log
+*.tmp
+*.bak
+
+# Резервные копии
+backups/
+*.backup
+
+# Редакторы и операционные системы
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
